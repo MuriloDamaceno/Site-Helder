@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;;
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    place-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background-color: #0d3819;
+    background-image: url('./assets/fundo.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.Titulo {
+    color: #fdfae9;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.conteiner-login {
+    background-color: #8ab185;
+    padding: 40px;
+    border-radius: 10px;
+    width: 40vw;
+    max-width: 90%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    display: grid;
+    gap: 15px;
+    text-align: center;
+}
+
+.conteiner-login h2 {
+    color: #fff;
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.conteiner-login form {
+    display: grid;
+    gap: 12px;
+}
+
+.conteiner-login input {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #2d4632;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+.botao:hover {
+    background-color: #3e6341;
+}
+
+.links {
+    font-size: 0.9em;
+    color: #fdfae9;
+    margin-top: 10px;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .titulo {
+        font-size: 2em;
+    }
+
+    .container-cadastro {
+        padding: 25px;
+        width: 90%;
+    }
+
+    .container-cadastro h2 {
+        font-size: 1.6em;
+    }
+
+    .container-cadastro input,
+    .container-cadastro button {
+        font-size: 0.95em;
+        padding: 10px;
+    }
+
+    .login-link {
+        font-size: 0.8em;
+    }
+}
+
+label[for="Caixa"] {
+    font-size: 0.9em;
+    color: #2d2d2d;
+}
+
+#Caixa {
+    margin-right: 6px;
+}
+
+.mostrar-senha-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 10px 0;
+    gap: 6px;
+    font-size: 0.9em;
+}

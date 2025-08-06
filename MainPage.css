@@ -1,0 +1,199 @@
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #5E965F;
+}
+
+
+main {
+    margin: auto;
+    padding: 10px;
+}
+
+.produto {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1vw;
+    padding: 2vw;
+}
+
+.prd {
+    background-color: #D8B575;
+    padding: 1vw;
+    width: 20vw;
+    flex: auto;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.produto img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.Cabeçalho {
+    background-image: url(./assets/header.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.conteinerhe {
+    width: 90%;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    text-align: center;
+    
+}
+
+.conteinerhe h1 {
+    font-family: 'Georgia', serif;
+    font-size: 2.5vw;
+}
+
+.menu a {
+    color: white;
+    margin: 0 10px;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 1.2vw;
+
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.Categorias {
+    background-color: #124523;
+    width: 100%;
+    height: 50px;
+    text-align: center;
+    justify-items: center;
+}
+
+.Categorias a {
+    font-size: xx-large;
+    padding: 3vw;
+    font-size: cover;
+    margin: 1vw;
+}
+
+i#burguer img{
+    width: 5vw;
+    text-align: center;
+    justify-content: center;
+    margin: 1vw;
+}
+
+i#burguer {
+    padding: 10px;
+}
+
+main .lupa {
+    width: 1.5vw;
+}
+
+.banner {
+    justify-content: center;
+    text-align: center;
+    display: flex;
+
+}
+
+.banner img {
+    width: 95%;
+    height: auto;
+    display: block;
+    padding: 2vh;
+    border-radius: 20px;
+}
+
+.conteiner-pesquisa {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0.5vw auto;
+    width: 95%;
+    background-color: white;
+    border-radius: 20px;
+    padding: 0.5vw 1vw;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+.Pesquisa {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 0.8vw;
+    font-size: 1.2vw;
+    border-radius: 20px;
+    background-color: transparent;
+}
+
+.lupa {
+    width: 5vw;
+    margin-left: 1vw;
+    cursor: pointer;
+}
+
+h6 {
+    font-size: x-large;
+}
+
+.redondo {
+    background-color: #CAA178;
+    border-radius: 13px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+}
+
+h5 {
+    color: red;
+    font-size: x-large;
+}
+span {
+    color: red;
+}
+
+.conteiner-carrinho {
+    background-color: #5F8D59;
+    border-radius: 20px;
+    padding: 1vw;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 5vw;
+    height: auto;
+    margin-right: 2vw;
+}
+
+.conteiner-carrinho img {
+    width: 100%;
+    height: auto;
+    text-align: center;
+}
+
+main a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+
+

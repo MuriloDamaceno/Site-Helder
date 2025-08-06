@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <!-- Titulo -->
+    <h1 class="Titulo">Animal Home</h1>
+
+    <!-- Main-conteiner -->
+     <div class="conteiner-login">
+        
+        <!-- IMG -->
+        <div>
+            <img src="./assets/icon.png" alt="icone de perfil">
+        </div>
+
+        <!-- logar-se -->
+         <h2>logar-se</h2>
+
+         <!-- Informações -->
+        <form>
+            <input type="text" id="Nome" placeholder="Nome do usuário...">
+            <input type="password" id="Senha" placeholder="Senha..." id="password">
+            
+            <div class="mostrar-senha-container">            
+                <input type="checkbox" id="Caixa" onclick="togglePassword()">
+                <label for="Caixa"> Mostrar senha.</label>
+            </div> 
+            
+            <a href="MainPage.html" class="botao">Criar uma conta</a>
+
+            <div class="links">
+                <a href="cadastro.html">Cadastrar-se</a> /
+                <a href="#">Esqueci minha senha</a>
+            </div>
+        </form>
+     </div>
+
+    <script>
+        function togglePassword() {
+            const pass = document.getElementById("Senha");
+            pass.type = pass.type === "password" ? "text" : "password";
+         }
+    </script>
+</body>
+</html>

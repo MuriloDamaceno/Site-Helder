@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+}
+
+body {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    place-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background-color: #0d3819;
+    background-image: url('./assets/fundo.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.titulo {
+    color: #fdfae9;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.container-cadastro {
+    background-color: #8ab185;
+    padding: 40px;
+    border-radius: 10px;
+    width: 400px;
+    max-width: 90%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    display: grid;
+    gap: 15px;
+    text-align: center;
+}
+
+.container-cadastro h2 {
+    color: #fff;
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.container-cadastro form {
+    display: grid;
+    gap: 12px;
+}
+
+.container-cadastro input {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.container-cadastro .botao {
+    background-color: #2d4632;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.container-cadastro .botao:hover {
+    background-color: #3e6341;
+}
+
+.login-link {
+    font-size: 0.9em;
+    color: #fdfae9;
+    margin-top: 10px;
+}
+
+.login-link a {
+    color: #a5b5ff;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .titulo {
+        font-size: 2em;
+    }
+
+    .container-cadastro {
+        padding: 25px;
+        width: 90%;
+    }
+
+    .container-cadastro h2 {
+        font-size: 1.6em;
+    }
+
+    .container-cadastro input,
+    .container-cadastro button {
+        font-size: 0.95em;
+        padding: 10px;
+    }
+
+    .login-link {
+        font-size: 0.8em;
+    }
+}
